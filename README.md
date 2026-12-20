@@ -3,13 +3,15 @@
 > Fundamentals Pipeline assignment — Technology-Driven Design, University of Antwerp
 
 ## 1. Component / Challenge Chosen
-<!-- Describe the fundamentals challenge or component this pipeline addresses. What problem does it solve, and why did you pick it? -->
+A cyclist replacing worn cleats may know what their pedals look like without knowing which cleats to buy. LOOK Kéo and Shimano SPD-SL are particularly easy to confuse. Both use a three-bolt shoe mounting pattern, but their cleats fit different pedal mechanisms.
+PedalScan lets a cyclist photograph one pedal or upload a picture. When the model finds a clear match, the Dutch-language interface shows the pedal system, a compatible cleat, the shoe mounting pattern and a link to Decathlon Belgium.
+Working in the cycling department at Decathlon, I frequently encounter customers who are unsure which cleats are compatible with their pedals. This problem extends beyond choosing the right cleats, as different pedal systems also require different mounting configurations on cycling shoes. The visual similarities between certain pedal systems make this particularly confusing for inexperienced cyclists.
+These recurring experiences inspired me to develop PedalScan, an accessible tool that uses image recognition to identify pedal systems and guide customers towards compatible cleats and cycling shoes. The goal is to simplify the purchasing process, reduce incorrect purchases and help customers make informed decisions independently.
 
 ## 2. Model Type: Teachable Machine or Roboflow
 <!-- Delete the option you did not use. -->
+- [x] Teachable Machine
 
-- [ ] Teachable Machine
-- [ ] Roboflow
 
 ## 3. Model Files / API Details
 <!--
@@ -28,10 +30,11 @@ the Roboflow project/version used.
 
 ## 4. Known Limitations
 <!-- Be honest — this is graded as documentation quality, not as a penalty. E.g. lighting sensitivity, class confusion, latency, mobile camera issues, etc. -->
+-A small pedal surrounded by background clutter can lead to confusion between LOOK Kéo and Shimano SPD-SL.
+-Most images show the same physical pedals under similar lighting. Performance on other models, worn pedals and pedals mounted on bikes remains uncertain.
+-There is no dedicated background or unknown class. An unrelated object can still receive a high score.
+-The scanner cannot check the sole of a cycling shoe from a pedal photo. Verify the pedal markings and shoe mounting pattern before buying cleats.
 
--
--
--
 
 ## 5. Screenshot / GIF
 <!-- Add an image or GIF of the app running and reference it here. -->
