@@ -1,4 +1,4 @@
-# [Project Title]
+# Pedalscan
 
 > Fundamentals Pipeline assignment — Technology-Driven Design, University of Antwerp
 
